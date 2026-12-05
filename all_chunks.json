@@ -1,0 +1,52 @@
+[
+  {
+    "source": "employee_handbook",
+    "chunk_number": 1,
+    "text": "Employee Handbook\n\nCompany: PeoplePilot Demo Company\n\n1. Working Hours\n\nThe standard working hours are 9:00 AM to 6:00 PM, Monday to Friday.\n\n2. Attendance\n\nEmployees are expected to arrive on time and maintain regular attendance.\n\n3. Remote Work\n\nRemote work requires approval from the reporting manager.\n\n4. Workplace Behaviour\n\nEmployees must treat colleagues respectfully and maintain professional behaviour.\n\n5. Dress Code\n\nEmployees should follow appropriate professional or business-casual att"
+  },
+  {
+    "source": "employee_handbook",
+    "chunk_number": 2,
+    "text": "l behaviour.\n\n5. Dress Code\n\nEmployees should follow appropriate professional or business-casual attire.\n\n6. Confidentiality\n\nEmployees must protect company information and must not share confidential data with unauthorized people.\n\n7. Reporting Issues\n\nEmployees can contact the HR department for workplace concerns or support.\n\nNote: This is fictional sample policy data created for the PeoplePilot AI project."
+  },
+  {
+    "source": "employee_handbook",
+    "chunk_number": 3,
+    "text": " AI project."
+  },
+  {
+    "source": "leave_policy",
+    "chunk_number": 1,
+    "text": "Employee Leave Policy\n\nCompany: PeoplePilot Demo Company\n\n1. Annual Leave\n\nEmployees receive 18 days of paid annual leave every year.\n\n2. Sick Leave\n\nEmployees receive 10 days of paid sick leave every year. A medical certificate may be requested for extended sick leave.\n\n3. Casual Leave\n\nEmployees receive 6 days of casual leave every year for personal needs.\n\n4. Leave Application\n\nEmployees should submit leave requests to their reporting manager at least 3 working days in advance, except in emer"
+  },
+  {
+    "source": "leave_policy",
+    "chunk_number": 2,
+    "text": " submit leave requests to their reporting manager at least 3 working days in advance, except in emergencies.\n\n5. Public Holidays\n\nEmployees are entitled to holidays announced in the company’s official holiday calendar.\n\n6. Leave Approval\n\nAll planned leave requests require manager approval.\n\nNote: This is fictional sample policy data created for the PeoplePilot AI project. It is not an actual company’s policy."
+  },
+  {
+    "source": "leave_policy",
+    "chunk_number": 3,
+    "text": "any’s policy."
+  },
+  {
+    "source": "onboarding_policy",
+    "chunk_number": 1,
+    "text": "Employee Onboarding Policy\n\n1. Purpose\n\nThis policy helps new employees understand the onboarding process and become familiar with the company.\n\n2. First Day\n\n* Employees should report to HR on their first working day.\n* HR will explain company policies and workplace rules.\n* Employees will receive their login credentials and necessary access.\n* Employees will be introduced to their team.\n\n3. Required Documents\n\nNew employees should submit:\n\n* Government-issued identity proof.\n* Educational cert"
+  },
+  {
+    "source": "onboarding_policy",
+    "chunk_number": 2,
+    "text": "ired Documents\n\nNew employees should submit:\n\n* Government-issued identity proof.\n* Educational certificates.\n* Previous employment documents, if applicable.\n* Bank account details.\n* Passport-size photographs.\n\n4. Orientation\n\n* New employees will attend an introduction session.\n* HR will explain company rules, benefits and working hours.\n* Employees will learn about their responsibilities and reporting managers.\n\n5. Training\n\n* Employees may receive role-specific training.\n* Managers will guid"
+  },
+  {
+    "source": "onboarding_policy",
+    "chunk_number": 3,
+    "text": "porting managers.\n\n5. Training\n\n* Employees may receive role-specific training.\n* Managers will guide employees during their initial training period.\n* Employees should contact their manager or HR if they need assistance.\n\n6. HR Support\n\nFor questions about onboarding, documentation or company procedures, employees should contact the HR department.\n\n7. Policy Note\n\nThis is a sample onboarding policy created for the PeoplePilot AI project. It should be customized to match an actual company’s rule"
+  },
+  {
+    "source": "onboarding_policy",
+    "chunk_number": 4,
+    "text": "cy created for the PeoplePilot AI project. It should be customized to match an actual company’s rules before real-world use."
+  }
+]
